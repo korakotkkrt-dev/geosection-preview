@@ -4,6 +4,19 @@
 
 หน้านี้ใช้แจกไฟล์สำหรับทดลองใช้เท่านั้น ไม่มีซอร์สโค้ดในที่เก็บนี้
 
+## ลิงก์ทั้งหมดอยู่ที่หน้านี้
+
+ลิงก์เดียวที่ต้องจำคือหน้านี้: https://github.com/korakotkkrt-dev/geosection-preview (ทุกลิงก์ด้านล่างเปิดจากที่นี่ได้)
+
+| ต้องการ | ลิงก์ |
+|---|---|
+| โหลดโปรแกรม (zip) | [Release v7.0-preview-2026-12-16](https://github.com/korakotkkrt-dev/geosection-preview/releases/tag/v7.0-preview-2026-12-16) |
+| ดูหน้าตาโปรแกรมทั้งหมด (ภาพ + คำอธิบาย) | [docs/ui-review/README.md](docs/ui-review/README.md) |
+| สรุป Design System (ฟอนต์ สี ไอคอน ปุ่ม) | [UI_DESIGN_SYSTEM.md](docs/ui-review/UI_DESIGN_SYSTEM.md) |
+| โครงสร้างหน้าจอและเมนู | [UI_STRUCTURE.md](docs/ui-review/UI_STRUCTURE.md) |
+| ภาพหน้าจอหลัก 3 หน้า | [01](docs/ui-review/01-main-screen.png) · [02](docs/ui-review/02-main-screen.png) · [03](docs/ui-review/03-main-screen.png) |
+| ภาพเพิ่มเติม (เมนู ไดอะล็อก มุมมอง) | [docs/ui-review/screenshots/](docs/ui-review/screenshots/) |
+
 ## ดาวน์โหลด
 
 ไปที่ [Releases](../../releases/latest) แล้วโหลดไฟล์ `GeoSection_Portable_...zip` (ประมาณ 117 MB)

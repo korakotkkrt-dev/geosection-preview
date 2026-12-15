@@ -111,7 +111,7 @@
 | `dialog-snapping-options.png` | Snapping: snap to object / grid, ระยะ | Tools > Snapping options |
 | `dialog-materials.png` | Material sets (ตารางวัสดุจากหลุมเจาะ) | Structures > Show materials |
 | `dialog-soil-layers.png` | Modify soil layers: คอลัมน์หลุม, ค่าที่อ่านได้ (KPT/SPT), ชั้นดิน | Soil > Modify soil layers |
-| `dialog-parameter-distribution.png` | การกระจายค่าพารามิเตอร์ชั้นดิน (กราฟ + ตาราง) | Soil > การกระจายค่าพารามิเตอร์ |
+| `dialog-parameter-distribution.png` | การกระจายค่าพารามิเตอร์ชั้นดิน (ฮิสโตแกรม + ตาราง) ภาพนี้เป็นรุ่นทดลองเดิม ตอนนี้มีตัวเลือกเส้นโค้ง Normal และช่อง "SD เอง" ดู README หัวข้อ "การแก้ไขหลังถ่ายภาพชุดแรก" | Soil > การกระจายค่าพารามิเตอร์ |
 | `dialog-ground-table.png` | จุดผิวดิน (วางตารางจาก Excel ได้) | ปุ่ม "ตารางจุดผิวดิน" |
 | `dialog-water-table.png` | จุดของเส้นระดับน้ำ | Water > KeyIn Pore-Water Pressure |
 | `dialog-define-analyses.png` | Define Analyses (แท็บ Settings / Slip Surface / Advanced) | Define > Analyses |
